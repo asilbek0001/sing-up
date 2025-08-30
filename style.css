@@ -1,0 +1,86 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+.div1{
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100vh;
+    background-color: rgb(104, 104, 235);
+}
+.divv1{
+    width: 30%;
+    height: 75vh;
+    background-color: white;
+    border-radius: 10px;
+    position: relative; 
+    display: inline-block;
+}
+.divv1 h2 {
+    margin-left: 30px;
+    margin-top: 20px;
+}
+.divv1 p {
+    font-size: 18px;
+    margin-left: 30px;
+    margin-top: 10px;
+}
+.divv1 input {
+    padding-right: 40px;
+    width: 250px;
+    height: 40px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    border: 2px solid #ccc;  
+    border-radius: 5px;     
+    padding: 8px; 
+    width: 80%;
+    height: 5vh;
+    margin-left: 30px;
+    margin-top: 10px;
+}
+#i1{
+    position: absolute;
+    right: 40px;
+    top: 24%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    color: #888;
+}
+#i2{
+    position: absolute;
+    right: 40px;
+    top: 43%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    color: #888;
+}
+#i3{
+    position: absolute;
+    right: 40px;
+    top: 63%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    color: #888;
+}
+.divv1 button {
+    width: 85%;
+    height: 7vh; 
+    margin-left: 30px;
+    margin-top: 15px;
+    border: none; 
+    border-radius: 10px;
+    background-color: blue;
+    color: white;
+}
+.a1 {
+    display: inline-block;
+    color: blue;
+    margin-left: 225px;
+    position: absolute;
+    margin-top: -20px;
+    font-size: 18px;
+    text-decoration: none;
+}
